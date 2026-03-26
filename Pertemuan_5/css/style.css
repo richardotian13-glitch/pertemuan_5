@@ -1,0 +1,44 @@
+/* selektor universal */
+
+*{
+    margin: 20px;
+    padding: 20;
+   
+}
+
+body {
+    background-color: blue;
+    color: rgb(43, 168, 226);
+ 
+}
+h1 {color: yellow;
+    font-size: 150px;
+    padding: 50px;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 50px;
+    border-color: rgn(241,246,244);
+    text-shadow: 7px 8px 5px rgb(0, 196, 230);
+}
+p {
+    color:brown(251, 23 23);
+    font-size: 150;
+    padding: 50px;
+    margin-top: 90px;
+    background-color: rgb(226, 141, 43);
+}
+
+
+    /* Selektor Class */
+    .text-center {
+        text-align: center;
+        margin-top: 25px;
+
+    }
+    /* Selektor id  */
+        github {
+            background-color: yellow;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 20px;
+    }
